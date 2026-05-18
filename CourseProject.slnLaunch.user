@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "CourseProject.API\\CourseProject.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "CourseProject\\CourseProject.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,695 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\CourseProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|f:\\courseproject\\clienwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|solutionrelative:clienwebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|f:\\courseproject\\clienwebapp\\clienwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|solutionrelative:clienwebapp\\clienwebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|CourseProject||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|f:\\courseproject\\courseproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|f:\\courseproject\\courseproject.shared\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|f:\\courseproject\\courseproject.shared\\models\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\models\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\importpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\importpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\exelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\exelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adduserform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\importpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\importpreviewform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\clientform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\courseprojectdataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\courseprojectdataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\importpreviewform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\importpreviewform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\createrequestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\createrequestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\masterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\masterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\managerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\managerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\properties\\settings.settings||{6D2695F9-5365-4A78-89ED-F205C045BFE6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\registrationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\registrationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\courseprojectdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\courseprojectdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\authorizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\authorizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|F:\\CourseProject\\courseproject\\forms\\adduserform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adduserform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienWebApp.csproj",
+              "DocumentMoniker": "F:\\CourseProject\\ClienWebApp\\ClienWebApp.csproj",
+              "RelativeDocumentMoniker": "ClienWebApp\\ClienWebApp.csproj",
+              "ToolTip": "F:\\CourseProject\\ClienWebApp\\ClienWebApp.csproj",
+              "RelativeToolTip": "ClienWebApp\\ClienWebApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T10:17:27.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseProject",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\CourseProject.csproj",
+              "RelativeDocumentMoniker": "CourseProject\\CourseProject.csproj",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\CourseProject.csproj",
+              "RelativeToolTip": "CourseProject\\CourseProject.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-13T10:17:21.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\CourseProject\\ClienWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "ClienWebApp\\Program.cs",
+              "ToolTip": "F:\\CourseProject\\ClienWebApp\\Program.cs",
+              "RelativeToolTip": "ClienWebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:06:56.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CourseProject.API\\appsettings.json",
+              "ToolTip": "F:\\CourseProject\\CourseProject.API\\appsettings.json",
+              "RelativeToolTip": "CourseProject.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T09:52:37.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject.Shared\\Constants\\Roles.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Constants\\Roles.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject.Shared\\Constants\\Roles.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Constants\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:48:03.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ImportedRequest.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:48:01.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImportPreviewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ImportPreviewForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:24:50.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManagerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ManagerForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:02:37.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddUserForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AddUserForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AddUserForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\AddUserForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:22:41.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthorizationForm.cs [Design]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AuthorizationForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:40:42.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthorizationForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AuthorizationForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AuthorizationForm.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAUwAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T19:09:54.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateRequestForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\CreateRequestForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:17:50.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AdminForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T15:48:45.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MasterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\MasterForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:27:10.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegistrationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\RegistrationForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:27:50.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ClientForm.cs",
+              "ToolTip": "D:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:27:37.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\User.cs",
+              "RelativeDocumentMoniker": "CourseProject\\User.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\User.cs",
+              "RelativeToolTip": "CourseProject\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:02:20.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Program.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Program.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Program.cs",
+              "RelativeToolTip": "CourseProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:20:07.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ImportedRequest.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\ImportedRequest.cs",
+              "RelativeDocumentMoniker": "CourseProject\\ImportedRequest.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\ImportedRequest.cs",
+              "RelativeToolTip": "CourseProject\\ImportedRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:59:03.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ExelHelper.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\ExelHelper.cs",
+              "RelativeDocumentMoniker": "CourseProject\\ExelHelper.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\ExelHelper.cs",
+              "RelativeToolTip": "CourseProject\\ExelHelper.cs",
+              "ViewState": "AgIAAHsBAAAAAAAAAAAAAFAAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:21:05.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ManagerForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ManagerForm.cs",
+              "ViewState": "AgIAAC4CAAAAAAAAAAAAANkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T22:02:39.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RegistrationForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\RegistrationForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\RegistrationForm.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:37:30.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MasterForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\MasterForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\MasterForm.cs",
+              "ViewState": "AgIAAHUBAAAAAAAAAAAAAC8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:33:59.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateRequestForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\CreateRequestForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\CreateRequestForm.cs",
+              "ViewState": "AgIAACMBAAAAAAAAAAAAAOoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:25:30.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddUserForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AddUserForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AddUserForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AddUserForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AddUserForm.cs",
+              "ViewState": "AgIAALgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-08T11:29:19.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AdminForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AdminForm.cs",
+              "ViewState": "AgIAAE0CAAAAAAAAAAAAAJQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:52:44.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ClientForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ClientForm.cs",
+              "ViewState": "AgIAAAEBAAAAAAAAAAAAADIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:28:55.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ImportPreviewForm.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ImportPreviewForm.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ImportPreviewForm.cs",
+              "ViewState": "AgIAAIECAAAAAAAAAAAAAAMCAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:24:59.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AdminForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AdminForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AdminForm.Designer.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAGIAAAB+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:37:47.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:34:49.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs",
+              "ToolTip": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T20:32:33.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ClientForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ClientForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ClientForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ClientForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ClientForm.Designer.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAAAJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:21:37.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CourseProjectDataSet.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\CourseProjectDataSet.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\CourseProjectDataSet.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\CourseProjectDataSet.Designer.cs",
+              "RelativeToolTip": "CourseProject\\CourseProjectDataSet.Designer.cs",
+              "ViewState": "AgIAAHYFAAAAAAAAAADwv4kFAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T15:19:59.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ImportPreviewForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ImportPreviewForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ImportPreviewForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ImportPreviewForm.Designer.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAYwIYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:25:13.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CreateRequestForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\CreateRequestForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\CreateRequestForm.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAAGMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T22:24:20.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MasterForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\MasterForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\MasterForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\MasterForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\MasterForm.Designer.cs",
+              "ViewState": "AgIAALQAAAAAAAAAAAAnwL8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T00:17:06.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ManagerForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAYwOwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T23:09:12.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "CourseProject\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T13:06:05.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Settings.settings",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Properties\\Settings.settings",
+              "RelativeDocumentMoniker": "CourseProject\\Properties\\Settings.settings",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Properties\\Settings.settings",
+              "RelativeToolTip": "CourseProject\\Properties\\Settings.settings",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002767|",
+              "WhenOpened": "2025-12-04T13:06:11.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CourseProjectDataSet.xsd",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\CourseProjectDataSet.xsd",
+              "RelativeDocumentMoniker": "CourseProject\\CourseProjectDataSet.xsd",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\CourseProjectDataSet.xsd",
+              "RelativeToolTip": "CourseProject\\CourseProjectDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-11-26T23:07:41.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "App.config",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\App.config",
+              "RelativeDocumentMoniker": "CourseProject\\App.config",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\App.config",
+              "RelativeToolTip": "CourseProject\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAB7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-26T20:51:56.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RegistrationForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\RegistrationForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\RegistrationForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T21:38:22.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "AddUserForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AddUserForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AddUserForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AddUserForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AddUserForm.Designer.cs",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAAAC0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T23:26:37.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AuthorizationForm.Designer.cs",
+              "DocumentMoniker": "F:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "ToolTip": "F:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T21:08:27.303Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

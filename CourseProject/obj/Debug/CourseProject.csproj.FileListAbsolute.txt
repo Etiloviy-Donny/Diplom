@@ -1,0 +1,100 @@
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\bin\Debug\CourseProject.exe.config
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\bin\Debug\CourseProject.exe
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\bin\Debug\CourseProject.pdb
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.AssemblyReference.cache
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.Properties.Resources.resources
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.GenerateResource.cache
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.CoreCompileInputs.cache
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.exe
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.pdb
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.AdminForm.resources
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.ManagerForm.resources
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.MasterForm.resources
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.AuthorizationForm.resources
+C:\Users\геллпплл\Что то на албанском\ispp-21\CourseProject\CourseProject\obj\Debug\CourseProject.CreateRequestForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\CourseProject.exe.config
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\CourseProject.exe
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\CourseProject.pdb
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\CourseProject.Shared.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Buffers.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.IO.Pipelines.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Memory.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Net.Http.Json.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Text.Json.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\CourseProject.Shared.pdb
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Buffers.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.IO.Pipelines.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Memory.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Net.Http.Json.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Text.Json.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.AssemblyReference.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.AddUserForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.AdminForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.AuthorizationForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.ClientForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.CreateRequestForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.ImportPreviewForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.ManagerForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.MasterForm.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.Properties.Resources.resources
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.GenerateResource.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.CoreCompileInputs.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CoursePr.A24D7140.Up2Date
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.exe
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.pdb
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.SuggestedBindingRedirects.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject\obj\Debug\CourseProject.exe.config
+D:\CourseProject\CourseProject\bin\Debug\CourseProject.exe.config
+D:\CourseProject\CourseProject\bin\Debug\CourseProject.exe
+D:\CourseProject\CourseProject\bin\Debug\CourseProject.pdb
+D:\CourseProject\CourseProject\bin\Debug\CourseProject.Shared.dll
+D:\CourseProject\CourseProject\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Buffers.dll
+D:\CourseProject\CourseProject\bin\Debug\System.ComponentModel.Annotations.dll
+D:\CourseProject\CourseProject\bin\Debug\System.IO.Pipelines.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Memory.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Net.Http.Json.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Numerics.Vectors.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Text.Encodings.Web.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Text.Json.dll
+D:\CourseProject\CourseProject\bin\Debug\System.Threading.Tasks.Extensions.dll
+D:\CourseProject\CourseProject\bin\Debug\CourseProject.Shared.pdb
+D:\CourseProject\CourseProject\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Buffers.xml
+D:\CourseProject\CourseProject\bin\Debug\System.IO.Pipelines.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Memory.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Net.Http.Json.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Numerics.Vectors.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Text.Encodings.Web.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Text.Json.xml
+D:\CourseProject\CourseProject\bin\Debug\System.Threading.Tasks.Extensions.xml
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.AssemblyReference.cache
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.SuggestedBindingRedirects.cache
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.exe.config
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.AddUserForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.AdminForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.AuthorizationForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.ClientForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.CreateRequestForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.ImportPreviewForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.ManagerForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.MasterForm.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.Properties.Resources.resources
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.GenerateResource.cache
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.csproj.CoreCompileInputs.cache
+D:\CourseProject\CourseProject\obj\Debug\CoursePr.A24D7140.Up2Date
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.exe
+D:\CourseProject\CourseProject\obj\Debug\CourseProject.pdb

@@ -1,0 +1,20 @@
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.deps.json
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.pdb
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.csproj.AssemblyReference.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.AssemblyInfoInputs.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.AssemblyInfo.cs
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.csproj.CoreCompileInputs.cache
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.dll
+C:\Users\геллпплл\Что то на албанском\Курсовой\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.pdb
+D:\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.deps.json
+D:\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.dll
+D:\CourseProject\CourseProject.Shared\bin\Debug\netstandard2.0\CourseProject.Shared.pdb
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.csproj.AssemblyReference.cache
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.AssemblyInfoInputs.cache
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.AssemblyInfo.cs
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.csproj.CoreCompileInputs.cache
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.dll
+D:\CourseProject\CourseProject.Shared\obj\Debug\netstandard2.0\CourseProject.Shared.pdb

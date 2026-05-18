@@ -1,0 +1,820 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\CourseProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|g:\\courseproject\\clienwebapp\\courseprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|solutionrelative:clienwebapp\\courseprojectcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|g:\\courseproject\\clienwebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|solutionrelative:clienwebapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|g:\\courseproject\\clienwebapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{504FE2A5-AFBC-491E-B05A-3EF611DF5E32}|ClienWebApp\\ClienWebApp.csproj|solutionrelative:clienwebapp\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\10.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|g:\\courseproject\\courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\clientform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\constants\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\createrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\masterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\managerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adminform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\controllers\\importcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\controllers\\importcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\controllers\\exportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\controllers\\exportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\authorizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\authorizationform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\services\\apiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\requests\\importresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\requests\\importresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\users\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\users\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\users\\roledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\users\\roledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\authorizationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\services\\authstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\controllers\\requestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\models\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\models\\request.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\masterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\masterform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\exelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\exelhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\managerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\managerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\forms\\adminform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\courseproject.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\courseproject.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|G:\\CourseProject\\courseproject\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{09EC8771-6CF5-40DE-AD79-805E5D87AA48}|CourseProject\\CourseProject.csproj|solutionrelative:courseproject\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\courseproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\courseproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\courseproject.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\courseproject.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|G:\\CourseProject\\CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\requests\\searchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\requests\\searchrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\requests\\requestresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\requests\\requestresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\requests\\updaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\requests\\updaterequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\dtos\\requests\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\dtos\\requests\\createrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|g:\\courseproject\\courseproject.api\\courseproject.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{B295F2E8-6D25-47F6-8483-C6E93ABFF421}|CourseProject.API\\CourseProject.API.csproj|solutionrelative:courseproject.api\\courseproject.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|g:\\courseproject\\courseproject.shared\\models\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{029F7D6C-3E0A-4EC5-8BC2-A907987B5FA5}|CourseProject.Shared\\CourseProject.Shared.csproj|solutionrelative:courseproject.shared\\models\\importedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseProjectContext.cs",
+              "DocumentMoniker": "G:\\CourseProject\\ClienWebApp\\CourseProjectContext.cs",
+              "RelativeDocumentMoniker": "ClienWebApp\\CourseProjectContext.cs",
+              "ToolTip": "G:\\CourseProject\\ClienWebApp\\CourseProjectContext.cs",
+              "RelativeToolTip": "ClienWebApp\\CourseProjectContext.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T00:57:45.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\ClienWebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ClienWebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "G:\\CourseProject\\ClienWebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ClienWebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T00:57:39.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "G:\\CourseProject\\ClienWebApp\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "ClienWebApp\\Models\\ErrorViewModel.cs",
+              "ToolTip": "G:\\CourseProject\\ClienWebApp\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "ClienWebApp\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T00:57:32.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Microsoft.PackageDependencyResolution.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\10.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\10.0.204\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.PackageDependencyResolution.targets",
+              "ViewState": "AgIAAPQAAAAAAAAAAAASwAkBAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-05-18T00:57:08.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ImportController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Controllers\\ImportController.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Controllers\\ImportController.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Controllers\\ImportController.cs",
+              "RelativeToolTip": "CourseProject.API\\Controllers\\ImportController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv9MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:50:02.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AdminForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\AdminForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AdminForm.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:57:12.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthorizationForm.Designer.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AuthorizationForm.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:11:29.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ManagerForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\ManagerForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ManagerForm.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAwwC4BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:58:16.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MasterForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\MasterForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\MasterForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\MasterForm.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAIwNQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:58:33.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClientForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ClientForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\ClientForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ClientForm.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:21:21.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CreateRequestForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\CreateRequestForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\CreateRequestForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\CreateRequestForm.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAowF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:20:56.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Roles.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Constants\\Roles.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Constants\\Roles.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Constants\\Roles.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Constants\\Roles.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:24:15.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Controllers\\AuthController.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CourseProject.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwFMAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:33:48.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CourseProject.API\\Properties\\launchSettings.json",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CourseProject.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T06:05:08.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AuthState.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Services\\AuthState.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Services\\AuthState.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Services\\AuthState.cs",
+              "RelativeToolTip": "CourseProject\\Services\\AuthState.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:23:48.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ApiClient.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Services\\ApiClient.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Services\\ApiClient.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Services\\ApiClient.cs",
+              "RelativeToolTip": "CourseProject\\Services\\ApiClient.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAAwwLsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:26:48.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ImportResultDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\ImportResultDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Requests\\ImportResultDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\ImportResultDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Requests\\ImportResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:19:56.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ExportController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Controllers\\ExportController.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Controllers\\ExportController.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Controllers\\ExportController.cs",
+              "RelativeToolTip": "CourseProject.API\\Controllers\\ExportController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowFQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:21:30.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Request.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Models\\Request.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Models\\Request.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Models\\Request.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Models\\Request.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:23:29.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Models\\User.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Models\\User.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Models\\User.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:22:01.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Data\\AppDbContext.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CourseProject.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:01:16.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MasterDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Users\\MasterDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Users\\MasterDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Users\\MasterDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Users\\MasterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:05:37.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RoleDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Users\\RoleDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Users\\RoleDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Users\\RoleDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Users\\RoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:06:14.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Controllers\\UsersController.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "CourseProject.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwEMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:08:38.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\User.cs",
+              "RelativeDocumentMoniker": "CourseProject\\User.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\User.cs",
+              "RelativeToolTip": "CourseProject\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:10:11.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CourseProject.API\\appsettings.json",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\appsettings.json",
+              "RelativeToolTip": "CourseProject.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-12T03:57:10.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthorizationForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AuthorizationForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\AuthorizationForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AuthorizationForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:03:45.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Program.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Program.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Program.cs",
+              "RelativeToolTip": "CourseProject.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:00:36.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "App.config",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\App.config",
+              "RelativeDocumentMoniker": "CourseProject\\App.config",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\App.config",
+              "RelativeToolTip": "CourseProject\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-12T06:02:02.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RequestsController.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\Controllers\\RequestsController.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\Controllers\\RequestsController.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\Controllers\\RequestsController.cs",
+              "RelativeToolTip": "CourseProject.API\\Controllers\\RequestsController.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAmwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T03:54:28.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RegistrationForm.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\RegistrationForm.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\RegistrationForm.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\RegistrationForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:23:16.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ExelHelper.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\ExelHelper.cs",
+              "RelativeDocumentMoniker": "CourseProject\\ExelHelper.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\ExelHelper.cs",
+              "RelativeToolTip": "CourseProject\\ExelHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T06:25:40.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ManagerForm.Designer.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\ManagerForm.Designer.cs",
+              "ViewState": "AgIAABEBAAAAAAAAAAAAACIBAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:57:35.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AdminForm.Designer.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\AdminForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\AdminForm.Designer.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\AdminForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\AdminForm.Designer.cs",
+              "ViewState": "AgIAAB0BAAAAAAAAAAAQwC8BAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:55:53.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "CourseProject.API.csproj",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.csproj",
+              "RelativeDocumentMoniker": "CourseProject.API\\CourseProject.API.csproj",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.csproj",
+              "RelativeToolTip": "CourseProject.API\\CourseProject.API.csproj",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T05:51:11.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CourseProject.API.http",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.http",
+              "RelativeDocumentMoniker": "CourseProject.API\\CourseProject.API.http",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.http",
+              "RelativeToolTip": "CourseProject.API\\CourseProject.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-12T04:03:35.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MasterForm.Designer.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject\\Forms\\MasterForm.Designer.cs",
+              "RelativeDocumentMoniker": "CourseProject\\Forms\\MasterForm.Designer.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject\\Forms\\MasterForm.Designer.cs",
+              "RelativeToolTip": "CourseProject\\Forms\\MasterForm.Designer.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAAAN4AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:58:28.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CourseProject.API.GlobalUsings.g.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs",
+              "RelativeDocumentMoniker": "CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs",
+              "RelativeToolTip": "CourseProject.API\\obj\\Debug\\net8.0\\CourseProject.API.GlobalUsings.g.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:51:40.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "SearchRequestDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\SearchRequestDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Requests\\SearchRequestDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\SearchRequestDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Requests\\SearchRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T05:35:25.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CourseProject.Shared.csproj",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\CourseProject.Shared.csproj",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\CourseProject.Shared.csproj",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\CourseProject.Shared.csproj",
+              "RelativeToolTip": "CourseProject.Shared\\CourseProject.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T04:37:37.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Role.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Models\\Role.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Models\\Role.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:18:22.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CreateRequestDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\CreateRequestDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Requests\\CreateRequestDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\CreateRequestDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Requests\\CreateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:17:30.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:25:44.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UpdateRequestDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\UpdateRequestDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Requests\\UpdateRequestDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\UpdateRequestDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Requests\\UpdateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:27:53.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RequestResponseDto.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\RequestResponseDto.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\DTOs\\Requests\\RequestResponseDto.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\DTOs\\Requests\\RequestResponseDto.cs",
+              "RelativeToolTip": "CourseProject.Shared\\DTOs\\Requests\\RequestResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:27:26.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CourseProject.API",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.csproj",
+              "RelativeDocumentMoniker": "CourseProject.API\\CourseProject.API.csproj",
+              "ToolTip": "G:\\CourseProject\\CourseProject.API\\CourseProject.API.csproj",
+              "RelativeToolTip": "CourseProject.API\\CourseProject.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T04:35:17.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Class1.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Class1.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Class1.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:17:10.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ImportedRequest.cs",
+              "DocumentMoniker": "G:\\CourseProject\\CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "RelativeDocumentMoniker": "CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "ToolTip": "G:\\CourseProject\\CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "RelativeToolTip": "CourseProject.Shared\\Models\\ImportedRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T04:18:38.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\AppData\\Local\\Temp\\.vsdbgsrc\\4d72dd1ea5d4270b1443d854d6a0aa858c2a69b7ebed82ce8aa447be8347b641\\Form1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:30:58.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ManagerForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs",
+              "ToolTip": "C:\\Users\\\u0433\u0435\u043B\u043B\u043F\u043F\u043B\u043B\\\u0427\u0442\u043E \u0442\u043E \u043D\u0430 \u0430\u043B\u0431\u0430\u043D\u0441\u043A\u043E\u043C\\ispp-21\\CourseProject\\CourseProject\\ManagerForm.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-03T20:30:58.372Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
